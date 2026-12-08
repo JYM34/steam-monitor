@@ -8,6 +8,7 @@ The version number is the client build's Unix timestamp; the Updated column show
 
 | Version | Channel | Updated (UTC) | steamclient64.dll |
 | --- | --- | --- | --- |
+| 1796754395 | Beta | 2026-12-08 18:26:35 UTC | [ef8dd74f6f97](steamclient/ef8dd74f6f97bc0b322a2d4e56d947abad3727dbfeafe763ca7d24bec455d922.toml) |
 | 1796257707 | Beta | 2026-12-03 00:28:27 UTC | [406d0037a321](steamclient/406d0037a3216091316753ffd3f33f2da90636463b4a0f00642ccc0e0b573e00.toml) |
 | 1794536281 | Beta | 2026-11-13 02:18:01 UTC | [669fa08e2592](steamclient/669fa08e259277fbf5a1dfe15ce88afe734e89151194304b44d92f418dcc985b.toml) |
 | 1794424036 | Stable | 2026-11-11 19:07:16 UTC | [ebf46f84606e](steamclient/ebf46f84606e4dc49ebd551f6621f7ca5c19927d572a49f0aa4925ce9414096c.toml) |
